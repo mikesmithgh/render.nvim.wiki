@@ -1,3 +1,2 @@
-Welcome to the render.nvim wiki!
+# 📸 render.nvim Wiki
 
-TODO: put something useful here
