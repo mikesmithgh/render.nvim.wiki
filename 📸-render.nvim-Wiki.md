@@ -1,5 +1,3 @@
-# 📸 render.nvim Wiki
-
 ## Demos
 ### ✂️ Capture to clipboard
 
