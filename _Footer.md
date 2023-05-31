@@ -1,1 +1,1 @@
-📸 render.nvim wiki 📸
+<div align="center">📸 render.nvim wiki 📸</div>
