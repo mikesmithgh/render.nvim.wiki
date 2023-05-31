@@ -1,4 +1,3 @@
-## Demos
 ### ✂️ Capture to clipboard
 
 https://github.com/mikesmithgh/render.nvim/assets/10135646/8924f18e-0471-4f40-902c-90bd3e78f09f
