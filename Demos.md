@@ -4,7 +4,7 @@ https://github.com/mikesmithgh/render.nvim/assets/10135646/8924f18e-0471-4f40-90
 
 ### 🔳 Add window's shadow in window capture mode
 
-#### Capture without window shadow (left) vs Capture with window shadow (right)
+Capture without window shadow (left) vs Capture with window shadow (right)
 
 ![render-nvim-shadow-diff](https://raw.githubusercontent.com/wiki/mikesmithgh/render.nvim/demos/render-nvim-shadow-diff.png)
 
