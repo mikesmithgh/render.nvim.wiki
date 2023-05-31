@@ -1,1 +1,1 @@
-hi
+📸 render.nvim wiki 📸
